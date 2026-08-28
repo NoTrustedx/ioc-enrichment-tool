@@ -126,13 +126,13 @@ py -m pip install aiohttp
 Clonar el repositorio:
 
 ```bash
-git clone https://github.com/TU-USUARIO/TU-REPOSITORIO.git
+git https://github.com/NoTrustedx/ioc-enrichment-tool.git
 ```
 
 Ingresar al directorio:
 
 ```bash
-cd TU-REPOSITORIO
+cd ioc-enrichment-tool
 ```
 
 Instalar las dependencias:
